@@ -190,7 +190,7 @@ Flask API  ←→  Streamlit Dashboard
 
 “I built an end-to-end ride analytics system that validates ride data, detects anomalies like high fares and rapid rides, calculates driver performance, and exposes results via APIs and a dashboard.”
 
----
+------
 
 ## 📌 Future Improvements
 
