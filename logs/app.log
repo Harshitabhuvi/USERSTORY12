@@ -1,0 +1,12 @@
+2026-03-30 21:13:15,954 - INFO - 🚀 Pipeline started
+2026-03-30 21:13:15,954 - INFO - Loading drivers from data/drivers.csv
+2026-03-30 21:13:15,959 - INFO - 10 driver records loaded
+2026-03-30 21:13:15,959 - INFO - Loading rides from data/rides.csv
+2026-03-30 21:13:15,962 - INFO - 15 ride records loaded
+2026-03-30 21:13:15,964 - INFO - Drivers validated: 10 → 8
+2026-03-30 21:13:15,966 - INFO - Rides validated: 15 → 9
+2026-03-30 21:13:15,979 - INFO - High fare anomalies: 1
+2026-03-30 21:13:15,979 - INFO - Rapid ride anomalies: 0
+2026-03-30 21:13:15,983 - INFO - Driver performance calculated
+2026-03-30 21:13:20,409 - INFO - ✅ Outputs saved successfully
+2026-03-30 21:13:20,409 - INFO - 🏁 Pipeline completed
